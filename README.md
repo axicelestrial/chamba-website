@@ -1,2 +1,2 @@
-# pmshrigmssscba-website
+# pmshrichamba-website
 PM SHRI Government Model Sr. Sec. School, Chamba website
